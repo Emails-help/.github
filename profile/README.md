@@ -1,0 +1,53 @@
+# emails.help
+
+**Email server settings you can check.**
+
+Every list of IMAP and SMTP settings prints a host and a port. None of them tell you which values the provider actually published, and which the author worked out.
+
+Spectrum makes the difference concrete. Its support article gives outgoing port 587 with "SSL: On", and never says whether that means STARTTLS or implicit TLS. Every tool that prints a value there is printing a guess you cannot tell apart from a fact.
+
+We publish this instead:
+
+```json
+"smtp": {
+  "host": "mobile.charter.net",
+  "port": 587,
+  "security": null,
+  "security_documented": false
+}
+```
+
+`null` is not missing data. It is the answer: **the provider does not say.**
+
+## What is here
+
+| | |
+| --- | --- |
+| **[emails-help-js](https://github.com/emails-help/emails-help-js)** | Resolve IMAP and SMTP settings for any address or domain, and how certain the answer is. Zero runtime dependencies. &middot; [npm](https://www.npmjs.com/package/emails-help) |
+| **[The dataset](https://emails.help/email-settings-dataset)** | Every provider on the site as one JSON file. Each value carries the page it was read from and the date it was last confirmed. CC BY 4.0. |
+| **Thunderbird ISPDB** | Settings verified here, contributed upstream, so Thunderbird configures those accounts without anyone visiting a website at all. |
+
+## Try it without installing anything
+
+```bash
+npx emails-help posteo.de
+npx emails-help me@charter.net     # the undocumented case
+npx emails-help yourcompany.com    # custom domains, matched on MX
+```
+
+Every result says **how** it was found and **how much the provider committed to** — `documented`, `undocumented`, or `inferred`.
+
+## Found a setting that is wrong?
+
+That is worth more to us than a new provider. Open an issue with the provider's own documentation page, and the value gets re-read against the source.
+
+## The rules this work follows
+
+- Every value comes from the provider's own documentation, and the page is cited beside it.
+- Where a provider does not state something, we say so. The gap is never filled with a plausible value.
+- Nothing is inferred from how a server happens to answer on a port.
+- No affiliation with any provider, and no phone numbers, ever.
+
+---
+
+Built alongside **[emails.help](https://emails.help)** — independent email help, with the source beside every fact.
