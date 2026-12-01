@@ -31,6 +31,18 @@ We publish this instead:
 | **[The dataset](https://emails.help/email-settings-dataset)** | Every provider on the site as one JSON file. Each value carries the page it was read from and the date it was last confirmed. CC BY 4.0. |
 | **Thunderbird ISPDB** | Settings verified here, contributed upstream, so Thunderbird configures those accounts without anyone visiting a website at all. |
 
+## Fixes we have sent upstream
+
+When settings that other projects ship are out of date, we report them with the provider's own documentation as evidence.
+
+| Project | Change | Status |
+| --- | --- | --- |
+| [nodemailer](https://github.com/nodemailer/nodemailer) | Remove the Tutanota, OpenMailBox and Zimbra presets, whose SMTP hosts do not exist | [Accepted](https://github.com/nodemailer/nodemailer/commit/1054218) |
+| [nodemailer](https://github.com/nodemailer/nodemailer) | GoDaddy preset: port 465 with TLS instead of plain port 25 | [Under review](https://github.com/nodemailer/nodemailer/pull/1932) |
+| [FairEmail](https://github.com/M66B/FairEmail) | cox.net moved to Yahoo's servers | [Accepted](https://github.com/M66B/FairEmail/commit/052893f93263b84a601ea338ee9db88f93eab8d0) |
+| [Thunderbird ISPDB](https://github.com/thunderbird/autoconfig) | Add Windstream | [Under review](https://github.com/thunderbird/autoconfig/pull/219) |
+| [Thunderbird ISPDB](https://github.com/thunderbird/autoconfig) | Remove goo.jp, pdx.edu and studenti.univr.it, whose servers no longer exist | Under review: [#221](https://github.com/thunderbird/autoconfig/pull/221), [#222](https://github.com/thunderbird/autoconfig/pull/222), [#223](https://github.com/thunderbird/autoconfig/pull/223) |
+
 ## Try it without installing anything
 
 ```bash
