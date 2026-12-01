@@ -42,6 +42,7 @@ When settings that other projects ship are out of date, we report them with the 
 | [FairEmail](https://github.com/M66B/FairEmail) | cox.net moved to Yahoo's servers | [Accepted](https://github.com/M66B/FairEmail/commit/052893f93263b84a601ea338ee9db88f93eab8d0) |
 | [Thunderbird ISPDB](https://github.com/thunderbird/autoconfig) | Add Windstream | [Under review](https://github.com/thunderbird/autoconfig/pull/219) |
 | [Thunderbird ISPDB](https://github.com/thunderbird/autoconfig) | Remove goo.jp, pdx.edu and studenti.univr.it, whose servers no longer exist | Under review: [#221](https://github.com/thunderbird/autoconfig/pull/221), [#222](https://github.com/thunderbird/autoconfig/pull/222), [#223](https://github.com/thunderbird/autoconfig/pull/223) |
+| [Mailspring](https://github.com/Foundry376/Mailspring) | cox.net moved to Yahoo; goo.jp closed; 11 more presets whose servers no longer exist | [Reported](https://community.getmailspring.com/t/several-built-in-provider-presets-point-at-mail-servers-that-no-longer-exist-cox-goo-and-others/14715) |
 
 ## Try it without installing anything
 
