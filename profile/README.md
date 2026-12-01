@@ -24,6 +24,10 @@ We publish this instead:
 | | |
 | --- | --- |
 | **[emails-help-js](https://github.com/emails-help/emails-help-js)** | Resolve IMAP and SMTP settings for any address or domain, and how certain the answer is. Zero runtime dependencies. &middot; [npm](https://www.npmjs.com/package/emails-help) |
+| **[email-providers](https://github.com/Emails-help/email-providers)** | Verified IMAP, SMTP and autoconfig settings, each value cited to the provider's own docs. |
+| **[smtp-bounce-codes](https://github.com/Emails-help/smtp-bounce-codes)** | SMTP reply and enhanced status codes, plus Gmail, Microsoft and Yahoo meanings. |
+| **[email-dns-test-suite](https://github.com/Emails-help/email-dns-test-suite)** | RFC-based fixtures for SPF, DKIM, DMARC and MX checkers. |
+| **[email-test-cases](https://github.com/Emails-help/email-test-cases)** | What an email tool should report in the cases that look alike. |
 | **[The dataset](https://emails.help/email-settings-dataset)** | Every provider on the site as one JSON file. Each value carries the page it was read from and the date it was last confirmed. CC BY 4.0. |
 | **Thunderbird ISPDB** | Settings verified here, contributed upstream, so Thunderbird configures those accounts without anyone visiting a website at all. |
 
