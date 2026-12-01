@@ -38,11 +38,13 @@ When settings that other projects ship are out of date, we report them with the 
 | Project | Change | Status |
 | --- | --- | --- |
 | [nodemailer](https://github.com/nodemailer/nodemailer) | Remove the Tutanota, OpenMailBox and Zimbra presets, whose SMTP hosts do not exist | [Accepted](https://github.com/nodemailer/nodemailer/commit/1054218) |
-| [nodemailer](https://github.com/nodemailer/nodemailer) | GoDaddy preset: port 465 with TLS instead of plain port 25 | [Accepted](https://github.com/nodemailer/nodemailer/pull/1932) |
-| [PHPMailer](https://github.com/PHPMailer/PHPMailer) | Gmail example: Gmail already saves a Sent copy, and the port is 465 | [Under review](https://github.com/PHPMailer/PHPMailer/pull/3399) |
+| [nodemailer](https://github.com/nodemailer/nodemailer) | GoDaddy preset: port 465 with TLS instead of plain port 25 | [Accepted](https://github.com/nodemailer/nodemailer/commit/4b0a14f) |
+| [PHPMailer](https://github.com/PHPMailer/PHPMailer) | Gmail example: Gmail already saves a Sent copy, and the port is 465 | [Accepted](https://github.com/PHPMailer/PHPMailer/pull/3399) |
 | [FairEmail](https://github.com/M66B/FairEmail) | cox.net moved to Yahoo's servers | [Accepted](https://github.com/M66B/FairEmail/commit/052893f93263b84a601ea338ee9db88f93eab8d0) |
 | [Thunderbird ISPDB](https://github.com/thunderbird/autoconfig) | Add Windstream | [Under review](https://github.com/thunderbird/autoconfig/pull/219) |
 | [Thunderbird ISPDB](https://github.com/thunderbird/autoconfig) | Remove goo.jp, pdx.edu and studenti.univr.it, whose servers no longer exist | Under review: [#221](https://github.com/thunderbird/autoconfig/pull/221), [#222](https://github.com/thunderbird/autoconfig/pull/222), [#223](https://github.com/thunderbird/autoconfig/pull/223) |
+| [curl](https://github.com/curl/everything-curl) | Everything curl book: the sending server looks up MX records, not the mail client | [Under review](https://github.com/curl/everything-curl/pull/662) |
+| [EmailValidator](https://github.com/egulias/EmailValidator) | DNS check: the address's own domain decides before its parents, so a Null MX is respected | [Under review](https://github.com/egulias/EmailValidator/pull/431) |
 | [Mailspring](https://github.com/Foundry376/Mailspring) | cox.net moved to Yahoo; goo.jp closed; 11 more presets whose servers no longer exist | [Reported](https://community.getmailspring.com/t/several-built-in-provider-presets-point-at-mail-servers-that-no-longer-exist-cox-goo-and-others/14715) |
 
 ## Try it without installing anything
