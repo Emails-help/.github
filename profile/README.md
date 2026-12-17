@@ -38,6 +38,14 @@ When settings that other projects ship are out of date, we report them with the 
 
 | Project | Change | Status |
 | --- | --- | --- |
+| [GitLab](https://gitlab.com/gitlab-org/gitlab) | Fix the swaks server and Google account links in Service Desk custom email setup | [Merged !283362](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/283362) |
+| [GitLab Helm chart](https://gitlab.com/gitlab-org/charts/gitlab) | Turn STARTTLS off in the IMAP examples that use implicit TLS on port 993 | [Merged !5759](https://gitlab.com/gitlab-org/charts/gitlab/-/merge_requests/5759) |
+| [GitLab Helm chart](https://gitlab.com/gitlab-org/charts/gitlab) | Correct the MailRoom webhook token setting paths | [Merged !5769](https://gitlab.com/gitlab-org/charts/gitlab/-/merge_requests/5769) |
+| [GitLab Helm chart](https://gitlab.com/gitlab-org/charts/gitlab) | Fix the `expungeDeleted` key name in the option tables | [Merged !5768](https://gitlab.com/gitlab-org/charts/gitlab/-/merge_requests/5768) |
+| [GitLab Helm chart](https://gitlab.com/gitlab-org/charts/gitlab) | Microsoft Graph sections: store the Entra app's client secret, not a mailbox password | [Merged !5760](https://gitlab.com/gitlab-org/charts/gitlab/-/merge_requests/5760) |
+| [GitLab](https://gitlab.com/gitlab-org/gitlab) | Use `RAILS_ENV` in the encrypted secret edit commands | [Merged !282900](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/282900) |
+| [GitLab](https://gitlab.com/gitlab-org/gitlab) | Add the missing `gitlab_url` to the self-compiled Service Desk webhook examples | [Merged !282911](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/282911) |
+| [GitLab](https://gitlab.com/gitlab-org/gitlab) | Say what `gitlab:incoming_email:check` covers on the Linux package | [Merged !282912](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/282912) |
 | [GitLab](https://gitlab.com/gitlab-org/gitlab) | Clarify that Exchange Online incoming mail uses Microsoft Graph | [Merged !279929](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/279929) |
 | [GitLab](https://gitlab.com/gitlab-org/gitlab) | Correct four copy-paste errors in incoming email examples | [Merged !279928](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/279928) |
 | [GitLab](https://gitlab.com/gitlab-org/gitlab) | Scope SMTP AUTH to the Microsoft 365 Service Desk mailbox and remove legacy TLS steps | [Merged !279377](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/279377) |
@@ -45,35 +53,56 @@ When settings that other projects ship are out of date, we report them with the 
 | [GitLab](https://gitlab.com/gitlab-org/gitlab) | Document why the Office 365 IMAP examples fail with Exchange Online | [Merged !278577](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/278577) |
 | [GitLab Omnibus](https://gitlab.com/gitlab-org/omnibus-gitlab) | Use port 587 in STARTTLS examples and document implicit TLS on port 465 | [Merged !10215](https://gitlab.com/gitlab-org/omnibus-gitlab/-/merge_requests/10215) |
 | [GitLab Omnibus](https://gitlab.com/gitlab-org/omnibus-gitlab) | Remove the password-based SMTP example for personal Outlook.com | [Merged !10214](https://gitlab.com/gitlab-org/omnibus-gitlab/-/merge_requests/10214) |
+| [mailcow](https://github.com/mailcow/mailcow-dockerized) | Correct the CardDAV port in Autodiscover and the CalDAV port type in Apple profiles | [Merged #7732](https://github.com/mailcow/mailcow-dockerized/pull/7732) |
+| [mailcow docs](https://github.com/mailcow/mailcow-dockerized-docs) | Clarify SPF and MTA-STS monitoring mode in English and German | [Merged #1010](https://github.com/mailcow/mailcow-dockerized-docs/pull/1010) |
 | [AWS SDK examples](https://github.com/awsdocs/aws-doc-sdk-examples) | Link the SES endpoint list and test the US East (N. Virginia) Region | [Merged #8298](https://github.com/awsdocs/aws-doc-sdk-examples/pull/8298) |
+| [AWS SDK examples](https://github.com/awsdocs/aws-doc-sdk-examples) | SES SMTP credential generator: Regions that match the SES SMTP endpoints | [Merged #8278](https://github.com/awsdocs/aws-doc-sdk-examples/pull/8278) |
 | [mail-parser](https://github.com/SpamScope/mail-parser) | Read stdin as raw bytes to preserve attachment data | [Fixed by maintainer](https://github.com/SpamScope/mail-parser/pull/200) |
 | [nodemailer](https://github.com/nodemailer/nodemailer) | Remove the Tutanota, OpenMailBox and Zimbra presets, whose SMTP hosts do not exist | [Accepted](https://github.com/nodemailer/nodemailer/commit/1054218) |
 | [nodemailer](https://github.com/nodemailer/nodemailer) | GoDaddy preset: port 465 with TLS instead of plain port 25 | [Accepted](https://github.com/nodemailer/nodemailer/commit/4b0a14f) |
+| [nodemailer](https://github.com/nodemailer/nodemailer) | BOL preset: the SMTP host is smtps.bol.com.br; smtp.bol.com.br does not exist | [Accepted](https://github.com/nodemailer/nodemailer/commit/2b1d82d0a8d9c7529b8966e4d9dfcaee8aa23f84) |
 | [PHPMailer](https://github.com/PHPMailer/PHPMailer) | Gmail example: Gmail already saves a Sent copy, and the port is 465 | [Accepted](https://github.com/PHPMailer/PHPMailer/pull/3399) |
 | [FairEmail](https://github.com/M66B/FairEmail) | cox.net moved to Yahoo's servers | [Accepted](https://github.com/M66B/FairEmail/commit/052893f93263b84a601ea338ee9db88f93eab8d0) |
-| [nodemailer](https://github.com/nodemailer/nodemailer) | BOL preset: the SMTP host is smtps.bol.com.br; smtp.bol.com.br does not exist | [Accepted](https://github.com/nodemailer/nodemailer/commit/2b1d82d0a8d9c7529b8966e4d9dfcaee8aa23f84) |
 | [Mailspring](https://github.com/Foundry376/Mailspring) | 19 built-in provider presets pointed at mail servers that no longer exist: removed, cox.net sent to Yahoo, Email.it IMAP host fixed | [Accepted](https://github.com/Foundry376/Mailspring/pull/3106) |
+| [Mailspring](https://github.com/Foundry376/Mailspring) | Follow-up by the maintainer: remove goo.jp, and serversp.us found in his own check | [Accepted](https://github.com/Foundry376/Mailspring/pull/3122) |
 | [Thunderbird ISPDB](https://github.com/thunderbird/autoconfig) | Remove goo.jp, pdx.edu and studenti.univr.it, whose servers no longer exist | Accepted: [#221](https://github.com/thunderbird/autoconfig/pull/221), [#222](https://github.com/thunderbird/autoconfig/pull/222), [#223](https://github.com/thunderbird/autoconfig/pull/223) |
-| [mailcow](https://github.com/mailcow/mailcow-dockerized) | Correct the CardDAV port in Autodiscover and the CalDAV port type in Apple profiles | [Under review](https://github.com/mailcow/mailcow-dockerized/pull/7732) |
-| [mailcow docs](https://github.com/mailcow/mailcow-dockerized-docs) | Clarify SPF and MTA-STS monitoring mode in English and German | [Under review](https://github.com/mailcow/mailcow-dockerized-docs/pull/1010) |
-| [Microsoft Learn](https://github.com/MicrosoftDocs/SupportArticles-docs) | Remove the retired Basic authentication workaround for Exchange Online POP and IMAP | [Under review](https://github.com/MicrosoftDocs/SupportArticles-docs/pull/2163) |
-| [BTCPay Server](https://github.com/btcpayserver/btcpayserver-doc) | Replace retired Gmail less-secure-app instructions with app-password setup | [Under review](https://github.com/btcpayserver/btcpayserver-doc/pull/1672) |
-| [Thunderbird ISPDB](https://github.com/thunderbird/autoconfig) | Remove q.com: CenturyLink moved these mailboxes to myctl.net | [Under review](https://github.com/thunderbird/autoconfig/pull/225) |
-| [Thunderbird ISPDB](https://github.com/thunderbird/autoconfig) | Add Windstream | [Under review](https://github.com/thunderbird/autoconfig/pull/219) |
-| [Thunderbird ISPDB](https://github.com/thunderbird/autoconfig) | `convert.py` exits 1 with a TypeError after printing a valid config when no output directory is given | [Under review](https://github.com/thunderbird/autoconfig/pull/226) |
 | [MailCore 2](https://github.com/MailCore/mailcore2) | Remove the Openmailbox provider, whose servers no longer exist | [Accepted](https://github.com/MailCore/mailcore2/pull/2024) |
-| [aiosmtpd](https://github.com/aio-libs/aiosmtpd) | Reset the transaction when DATA is rejected in strict ASCII mode | [Under review](https://github.com/aio-libs/aiosmtpd/pull/657) |
-| [Twilio SendGrid Python](https://github.com/sendgrid/sendgrid-python) | `Personalization.add_email(From(...))` made `send()` fail with a JSON serialization error | [Under review](https://github.com/sendgrid/sendgrid-python/pull/1138) |
-| [AWS SDK examples](https://github.com/awsdocs/aws-doc-sdk-examples) | SES SMTP credential generator: Regions that match the SES SMTP endpoints | [Accepted](https://github.com/awsdocs/aws-doc-sdk-examples/pull/8278) |
-| [curl](https://github.com/curl/everything-curl) | Everything curl book: the sending server looks up MX records, not the mail client | [Under review](https://github.com/curl/everything-curl/pull/662) |
-| [EmailValidator](https://github.com/egulias/EmailValidator) | DNS check: the address's own domain decides before its parents, so a Null MX is respected | [Under review](https://github.com/egulias/EmailValidator/pull/431) |
-| [Resend skills](https://github.com/resend/resend-skills) | Python examples: idempotency key goes in `options` | [Under review](https://github.com/resend/resend-skills/pull/182) |
-| [Microsoft Graph JS SDK](https://github.com/microsoftgraph/msgraph-sdk-javascript) | Large-upload resume sends a short body from the wrong offset | [Reported](https://github.com/microsoftgraph/msgraph-sdk-javascript/issues/2045) |
 | [imap_tools](https://github.com/ikvk/imap_tools) | Added optional UIDPLUS expunge for selected messages and refreshed server capabilities after login | [Fixed by maintainer](https://github.com/ikvk/imap_tools/commit/21a631a193cad73dd90f74c4f86cc9efc29f3954) |
+| [GitLab Omnibus](https://gitlab.com/gitlab-org/omnibus-gitlab) | Verify SMTP certificates in provider examples and note the Office 365 SMTP AUTH change | [Awaiting review !10265](https://gitlab.com/gitlab-org/omnibus-gitlab/-/merge_requests/10265) |
+| [GitLab Omnibus](https://gitlab.com/gitlab-org/omnibus-gitlab) | Use single quotes for SMTP passwords that contain a backslash | [Awaiting review !10292](https://gitlab.com/gitlab-org/omnibus-gitlab/-/merge_requests/10292) |
+| [GitLab Omnibus](https://gitlab.com/gitlab-org/omnibus-gitlab) | Use the current Brevo SMTP relay host | [Awaiting review !10289](https://gitlab.com/gitlab-org/omnibus-gitlab/-/merge_requests/10289) |
+| [GitLab Omnibus](https://gitlab.com/gitlab-org/omnibus-gitlab) | List the Zoho Mail SMTP host for paid organization accounts | [Awaiting review !10291](https://gitlab.com/gitlab-org/omnibus-gitlab/-/merge_requests/10291) |
+| [GitLab Omnibus](https://gitlab.com/gitlab-org/omnibus-gitlab) | Add `delete_after_delivery` and `expunge_deleted` settings for the Service Desk mailbox | [Awaiting review !10293](https://gitlab.com/gitlab-org/omnibus-gitlab/-/merge_requests/10293) |
+| [GitLab](https://gitlab.com/gitlab-org/gitlab) | Use port 587 in the self-compiled SMTP sample | [Awaiting review !283363](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/283363) |
+| [GitLab](https://gitlab.com/gitlab-org/gitlab) | Fix the incoming email `encrypted_secret_file` example path | [Awaiting review !283360](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/283360) |
+| [GitLab](https://gitlab.com/gitlab-org/gitlab) | Say that Microsoft Graph incoming email still needs a mailbox strategy | [Merged !283394](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/283394) |
+| [GitLab](https://gitlab.com/gitlab-org/gitlab) | Explain how the file hook example sends email | [Awaiting review !283395](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/283395) |
+| [GitLab mail_room](https://gitlab.com/gitlab-org/ruby/gems/gitlab-mail_room) | Replace the retired "less secure apps" advice in the README with app passwords | [Awaiting review !86](https://gitlab.com/gitlab-org/ruby/gems/gitlab-mail_room/-/merge_requests/86) |
+| [Mailspring](https://github.com/Foundry376/Mailspring) | Onboarding presets for nifty.com, PeoplePC, Soverin and Aruba: connect over TLS | [Awaiting review](https://github.com/Foundry376/Mailspring/pull/3182) |
+| [Mailspring](https://github.com/Foundry376/Mailspring) | Calendar: start the week by the language chosen in Preferences | [Awaiting review](https://github.com/Foundry376/Mailspring/pull/3183) |
+| [Mailspring](https://github.com/Foundry376/Mailspring) | Onboarding presets for AT&T, Verizon, OCN, BIGLOBE and plala: fill in the IMAP servers | [Awaiting review](https://github.com/Foundry376/Mailspring/pull/3184) |
+| [Mailspring](https://github.com/Foundry376/Mailspring) | Onboarding presets for CenturyTel, Qwest and Movistar: current servers and TLS | [Awaiting review](https://github.com/Foundry376/Mailspring/pull/3185) |
+| [Keycloak](https://github.com/keycloak/keycloak) | Email settings guide: usual port for each encryption option, and the missing authentication steps | [Awaiting review](https://github.com/keycloak/keycloak/pull/56331) |
+| [n8n](https://github.com/n8n-io/n8n-docs) | Send Email credentials: pair port 587 with SSL/TLS off for Gmail and Yahoo | [Awaiting review](https://github.com/n8n-io/n8n-docs/pull/5970) |
+| [Apache KIE](https://github.com/apache/incubator-kie-examples) | Gmail mailer example: STARTTLS on port 587 | [Awaiting review](https://github.com/apache/incubator-kie-examples/pull/2259) |
+| [Microsoft Learn](https://github.com/MicrosoftDocs/SupportArticles-docs) | Remove the retired Basic authentication workaround for Exchange Online POP and IMAP | [Awaiting review](https://github.com/MicrosoftDocs/SupportArticles-docs/pull/2163) |
+| [BTCPay Server](https://github.com/btcpayserver/btcpayserver-doc) | Replace retired Gmail less-secure-app instructions with app-password setup | [Awaiting review](https://github.com/btcpayserver/btcpayserver-doc/pull/1672) |
+| [Thunderbird ISPDB](https://github.com/thunderbird/autoconfig) | Remove q.com: CenturyLink moved these mailboxes to myctl.net | [Awaiting review](https://github.com/thunderbird/autoconfig/pull/225) |
+| [Thunderbird ISPDB](https://github.com/thunderbird/autoconfig) | Add Windstream | [Awaiting review](https://github.com/thunderbird/autoconfig/pull/219) |
+| [Thunderbird ISPDB](https://github.com/thunderbird/autoconfig) | `convert.py` exits 1 with a TypeError after printing a valid config when no output directory is given | [Awaiting review](https://github.com/thunderbird/autoconfig/pull/226) |
+| [aiosmtpd](https://github.com/aio-libs/aiosmtpd) | Reset the transaction when DATA is rejected in strict ASCII mode | [Awaiting review](https://github.com/aio-libs/aiosmtpd/pull/657) |
+| [Twilio SendGrid Python](https://github.com/sendgrid/sendgrid-python) | `Personalization.add_email(From(...))` made `send()` fail with a JSON serialization error | [Awaiting review](https://github.com/sendgrid/sendgrid-python/pull/1138) |
+| [curl](https://github.com/curl/everything-curl) | Everything curl book: the sending server looks up MX records, not the mail client | [Awaiting review](https://github.com/curl/everything-curl/pull/662) |
+| [EmailValidator](https://github.com/egulias/EmailValidator) | DNS check: the address's own domain decides before its parents, so a Null MX is respected | [Awaiting review](https://github.com/egulias/EmailValidator/pull/431) |
+| [Resend skills](https://github.com/resend/resend-skills) | Python examples: idempotency key goes in `options` | [Awaiting review](https://github.com/resend/resend-skills/pull/182) |
+| KMail (KDE) | Account wizard asks Thunderbird's database before the provider's own autoconfig | [Reported](https://bugs.kde.org/show_bug.cgi?id=529984) |
+| [GitLab](https://gitlab.com/gitlab-org/omnibus-gitlab) | Linux package has no Service Desk delete-after-delivery setting | [Reported #10306](https://gitlab.com/gitlab-org/omnibus-gitlab/-/work_items/10306) |
+| [GitLab](https://gitlab.com/gitlab-org/gitlab) | `gitlab:incoming_email:check` tests the wrong mailboxes when Incoming Email and Service Desk use different methods | [Reported #648412](https://gitlab.com/gitlab-org/gitlab/-/work_items/648412) |
+| [Microsoft Graph JS SDK](https://github.com/microsoftgraph/msgraph-sdk-javascript) | Large-upload resume sends a short body from the wrong offset | [Reported](https://github.com/microsoftgraph/msgraph-sdk-javascript/issues/2045) |
 | [Brevo Python SDK](https://github.com/getbrevo/brevo-python) | HTTP 429 raised as a generic error instead of the documented one | [Reported](https://github.com/getbrevo/brevo-python/issues/44) |
 | [Apps Script samples](https://github.com/googleworkspace/apps-script-samples) | Mail merge can pick the wrong draft when subjects repeat | [Reported](https://github.com/googleworkspace/apps-script-samples/issues/666) |
 
-Statuses checked on 10 December 2026.
+Statuses checked on 17 December 2026.
 
 The full list, including documentation corrections sent to email providers, is at **[emails.help/upstream-fixes](https://emails.help/upstream-fixes)**.
 
@@ -81,8 +110,8 @@ The full list, including documentation corrections sent to email providers, is a
 
 ```bash
 npx emails-help posteo.de
-npx emails-help me@charter.net     # the undocumented case
-npx emails-help yourcompany.com    # custom domains, matched on MX
+npx emails-help me@charter.net   # the undocumented case
+npx emails-help yourcompany.com  # custom domains, matched on MX
 ```
 
 Every result says **how** it was found and **how much the provider committed to** — `documented`, `undocumented`, or `inferred`.
